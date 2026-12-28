@@ -1,1 +1,0 @@
-# Aquanova_kupeli
